@@ -23,9 +23,9 @@ To be determined based on section registrations and the final course format.
 
 The final letter grade is based on the total score (TS) at the end of the semester:
 
-| A | B+ | B | C+ | C | D | F |
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| TS ≥ 90 | TS ≥ 82 | TS ≥ 75 | TS ≥ 67 | TS ≥ 60 | TS ≥ 50 | TS < 50 |
+| A | B+ | B | C+ | C | F |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| TS ≥ 90 | TS ≥ 82 | TS ≥ 75 | TS ≥ 67 | TS ≥ 60 | TS < 60 |
 
 ### Quizzes (20%)
 
