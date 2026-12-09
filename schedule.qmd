@@ -1,0 +1,136 @@
+---
+title: Course Schedule
+pagetitle: Schedule
+---
+
+<!--
+HOW TO EDIT THIS PAGE
+
+Each module is a "## Heading" followed by a box (::: module ... :::).
+Inside the box, each session is a date, then a line starting with ":   ",
+then the content indented by four spaces:
+
+Feb 1
+:   [Lecture]{.label .label-blue}
+
+    - Topic of the session
+    - [Slides](materials/slides.pdf)
+
+Labels: .label-blue, .label-green, .label-red, .label-purple, .label-yellow,
+        .label-grey (or just .label for the default blue).
+-->
+
+## Introduction and Setup
+
+::: module
+Jan 25
+:   [Lecture]{.label .label-blue}
+    [Workshop]{.label .label-green}
+
+    - Course overview and motivation
+    - Software introduction and installation guide
+:::
+
+## Module I: Resource Adequacy and Capacity Markets
+
+::: module
+Feb 1
+:   [Lecture]{.label .label-blue}
+
+    - Resource adequacy, reliability metrics, capacity credits, and capacity markets
+
+Feb 8
+:   [Workshop]{.label .label-green}
+
+    - Guided workshop: Monte Carlo reliability assessment
+    - [Julia notebook](#)
+
+Feb 15
+:   [Workshop]{.label .label-green}
+    [Quiz]{.label .label-red}
+
+    - Independent workshop
+    - Quiz 1
+:::
+
+## Module II: Capacity Planning and Energy Economics
+
+::: module
+Feb 22
+:   [Lecture]{.label .label-blue}
+    [Code due]{.label .label-red}
+
+    - Capacity Planning I: investment economics, screening curves, planning optimization
+
+Mar 1
+:   [Lecture]{.label .label-blue}
+
+    - Capacity Planning II: chronological models, storage, representative days
+
+Mar 8
+:   [Workshop]{.label .label-green}
+
+    - Guided workshop: expansion planning model and k-means clustering
+    - [Julia notebook](#)
+
+Mar 15
+:   [No class]{.label}
+
+    - Spring break
+
+Mar 22
+:   [Workshop]{.label .label-green}
+    [Quiz]{.label .label-red}
+
+    - Independent workshop
+    - Quiz 2
+
+Mar 29
+:   [Guest Lecture]{.label .label-purple}
+
+    - TBC
+:::
+
+## Module III: Production Cost and Electricity Market Modeling
+
+::: module
+Apr 5
+:   [Lecture]{.label .label-blue}
+    [Code due]{.label .label-red}
+
+    - Production Cost Model I: economic dispatch, unit commitment, reserves, prices
+
+Apr 12
+:   [Lecture]{.label .label-blue}
+
+    - Production Cost Model II: congestion, DC power flow, LMPs
+
+Apr 19
+:   [Guest Lecture]{.label .label-purple}
+
+    - Constance Crozier (Georgia Tech): Data Center Flexibility
+
+Apr 26
+:   [Workshop]{.label .label-green}
+
+    - Guided workshop: SCUC/SCED production cost model and reserve requirements
+    - [Julia notebook](#)
+
+May 3
+:   [Workshop]{.label .label-green}
+    [Quiz]{.label .label-red}
+
+    - Independent workshop
+    - Quiz 3
+:::
+
+## Final Exam
+
+::: module
+TBA
+:   [Exam]{.label .label-red}
+    [Code due]{.label .label-red}
+    [Project due]{.label .label-red}
+
+    - Final exam
+:::

@@ -1,62 +1,85 @@
----
-layout: page
-title: Course Info
-nav_order: 0
-permalink: /:path/
----
+# EMDA course website (Quarto)
 
-# Energy Markets and Data Analytics
+Source for <https://ropes-lab.github.io/emda>, built with [Quarto](https://quarto.org).
+It mirrors the earlier Just the Class (Jekyll) site.
 
-<img class="course-icons" src="{{ '/assets/images/ropes_icons.svg' | relative_url }}" alt="Icons for energy systems, data, and markets and analytics">
+## Where to edit what
 
+| To change…                          | Edit                                   |
+|:------------------------------------|:---------------------------------------|
+| Course info (landing page)          | `index.qmd`                            |
+| Policies and grading                | `policies.qmd`                         |
+| Weekly schedule                     | `schedule.qmd`                         |
+| Instructors and TAs                 | `team.yml` (photos go in `images/`)    |
+| Sidebar order, top links, footer    | `_quarto.yml`                          |
+| Colors and layout                   | `styles.scss`                          |
 
-This course is supported by the **[Rutgers Climate and Energy Institute](https://rcei.rutgers.edu)** and part of the [RCEI Clean Energy Graduate Certificate Program](https://rcei.rutgers.edu/about/programs/clean-energy-fellowship-certificate/clean-energy-certificate/).
+All pages are plain Markdown. You do not need to touch `_staffer.ejs`.
 
+### Schedule entries
 
-## Course information
+Each module is a heading followed by a card (`::: module` … `:::`). A session is a date,
+a line starting with `:   `, and content indented by four spaces:
 
-- **Course:** 16:540:559:01/90/91 – Energy Markets and Data Analytics
-- **Semester:** Spring 2027
-- **Meetings:** Mondays, 6–9 pm, COR 602
-- **Delivery format:** In-person, hybrid, or online (to be confirmed)
-- **Instructors:** Robert Mieth ([robert.mieth@rutgers.edu](mailto:robert.mieth@rutgers.edu)), Daniel Moore ([dm1317@scarletmail.rutgers.edu](mailto:dm1317@scarletmail.rutgers.edu))
-- **Office hours:** To be announced
-- **Course platforms:** Canvas
-- **Prerequisites:** Basic knowledge of optimization and mathematical programming (see [below](#prerequisites))
+```markdown
+## Module I: Resource Adequacy and Capacity Markets
 
-{: .note }
-The exact format of the course (online, in-person, or hybrid) will be determined shortly before or after the start of the semester, depending on the number of registrations. If you can attend in person, we strongly encourage you to register for section 01.
+::: module
+Feb 1
+:   [Lecture]{.label .label-blue}
 
-## Description
+    - Resource adequacy, reliability metrics
+    - [Slides](materials/module1-slides.pdf)
 
-Power and energy systems are the backbone of modern society. Their planning and operation require complex decision-making processes to ensure the reliability and affordability of electric power supply. This course provides students with the fundamental tools from mathematical modeling, data science, and energy economics to understand and contribute to today's challenges in energy system planning and markets.
+Feb 8
+:   [Workshop]{.label .label-green}
+    [Quiz]{.label .label-red}
 
-The material is covered through a series of lectures accompanied by interactive, hands-on workshop sessions that introduce state-of-the-art open-source computational tools.
+    - Guided workshop
+:::
+```
 
-## Learning goals
+Label colors: `.label-blue`, `.label-green`, `.label-red`, `.label-purple`,
+`.label-yellow`, `.label-grey`.
 
-The course is organized around three modules that reflect the typical approach to planning and modeling electric energy systems. See the [schedule]({{ site.baseurl }}/schedule/) for details.
+### Staff
 
-- **Module I – Resource adequacy and capacity markets.** Students will gain an understanding of the criteria and quantitative approaches used to plan energy systems, specifically the bulk power system. We introduce capacity credits, capacity markets, reliability metrics, and probabilistic Monte Carlo reliability assessment. Students will set up and run their own resource adequacy model on a test system.
-- **Module II – Capacity planning and energy economics.** Students will learn the fundamental economics of energy system investment planning (e.g., CAPEX, OPEX, fixed and variable cost, net present value, LCOE) and derive quantitative methods to plan an optimal technology portfolio. Students will perform clustering analysis to identify representative planning days and set up their own capacity planning optimization model.
-- **Module III – Production cost and electricity market modeling.** Students will learn about least-cost dispatch and electricity market clearing. We investigate cost drivers and operational security requirements and discuss marginal and locational marginal prices using linearized power flow models. Students will implement a multi-period production cost model from which electricity prices can be derived.
+Add a block to `team.yml`:
 
-## Course structure
+```yaml
+- name: Jane Doe
+  role: Teaching Assistant   # Professor | Instructor | Teaching Assistant
+  email: jane.doe@rutgers.edu
+  photo: images/jane.jpeg
+  meta:
+    Office Hours: Wed 2–3 pm, CoRE 701
+  description: Workshops
+```
 
-- **Lectures** introduce the concepts and models of each module.
-- **Guided workshops** are interactive, hands-on sessions in which we implement the methods from the lectures together.
-- **Independent workshops** give time to work on the models and the course project with access to the instructors, and include the module quiz.
-- **Course project:** A project developed throughout the semester using provided tasks, data, and supporting materials. Students work individually or in small groups, depending on enrollment. Project organization will be communicated at the beginning of the course.
+The "Teaching Assistants" section appears automatically once someone has that role.
 
-### Prerequisites
+### Adding a page
 
-There are no formal prerequisites, but students are expected to have basic knowledge of optimization and mathematical programming, e.g., at the level of *Deterministic Models in OR* (14:540:311) or equivalent. Prior programming experience is useful. We will provide self-study materials for students who wish to refresh the needed preliminaries.
+Create `newpage.qmd` with a `title:` and add it under `sidebar: contents:` in `_quarto.yml`.
 
-### Course materials and software
+### Callouts
 
-Lecture and workshop materials, data, supporting materials, and assignments will be provided through this website and/or Canvas. The workshops use [Julia](https://julialang.org) and [JuMP](https://jump.dev) as the central programming tools. No prior knowledge of either is required. Other programming languages or optimization environments may be used after consultation with the instructors.
+```markdown
+::: {.callout-note appearance="simple"}
+Text of the note.
+:::
+```
 
-## Quick links
+Also available: `callout-tip`, `callout-warning`, `callout-important`.
 
-- [Schedule]({{ site.baseurl }}/schedule/)
-- [Course Staff]({{ site.baseurl }}/staff/)
+## Preview locally
+
+```bash
+quarto preview
+```
+
+## Publishing
+
+Pushing to `main` runs `.github/workflows/publish.yml`, which renders the site and
+deploys it to GitHub Pages. In the repository settings, set
+**Pages → Build and deployment → Source** to **GitHub Actions**.

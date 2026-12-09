@@ -1,0 +1,27 @@
+# Course staff. One entry per person; shown on the "Course Team" page.
+#
+# Fields:
+#   name     (required)
+#   role     Professor | Instructor | Teaching Assistant  (decides the section)
+#   email    optional
+#   website  optional: makes the name a link
+#   pronouns optional
+#   photo    optional: file in images/
+#   meta     optional: any "Label: value" pairs, e.g. Office Hours
+#   description  optional: short text under the details
+
+- name: Robert Mieth
+  role: Professor
+  email: robert.mieth@rutgers.edu
+  photo: images/robert.jpeg
+  meta:
+    Office Hours: tbd
+  description: Professor
+
+- name: Daniel Moore
+  role: Instructor
+  email: daniel.l.moore@rutgers.edu
+  photo: images/daniel.jpeg
+  meta:
+    Office Hours: tbd
+  description: Workshops

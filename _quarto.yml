@@ -1,0 +1,54 @@
+# Site-wide settings. You rarely need to edit this file, except to add a page
+# to the sidebar (see `sidebar: contents:` below).
+
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "EMDA (16:540:559)"
+  description: "EMDA Course Website"
+  site-url: "https://ropes-lab.github.io/emda"
+  search:
+    location: navbar
+    type: textbox
+
+  # Top bar: search box plus the auxiliary links on the right.
+  navbar:
+    background: light
+    right:
+      - text: ROPES Lab
+        href: https://sites.rutgers.edu/ropes-lab/
+      - text: ROPES Lab on GitHub
+        href: https://github.com/ropes-lab
+
+  # Left sidebar: the order here is the navigation order.
+  sidebar:
+    style: docked
+    contents:
+      - text: Course Info
+        href: index.qmd
+      - text: Course Policies
+        href: policies.qmd
+      - text: Schedule
+        href: schedule.qmd
+      - text: Course Team
+        href: team.qmd
+
+  page-footer:
+    left: |
+      [![](/images/ropes_logo.svg){.lab-logo fig-alt="ROPES Lab logo"}](https://sites.rutgers.edu/ropes-lab/)
+      Energy Markets and Data Analytics · Rutgers University
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+    toc: false
+    grid:
+      sidebar-width: 248px
+      body-width: 800px
+      margin-width: 0px
+    anchor-sections: true
+    smooth-scroll: true
+    link-external-newwindow: false

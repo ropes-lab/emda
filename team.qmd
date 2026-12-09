@@ -1,0 +1,16 @@
+---
+title: Staff
+pagetitle: Course Team
+# The people are listed in team.yml. Edit that file to add or change staff.
+listing:
+  id: staff
+  contents: team.yml
+  template: _staffer.ejs
+  sort: false
+  filter-ui: false
+  sort-ui: false
+  page-size: 100
+---
+
+::: {#staff}
+:::

@@ -1,0 +1,26 @@
+<%
+// Renders team.yml. Edit team.yml, not this file.
+// (No indentation below: indented HTML would be read as a Markdown code block.)
+const groups = [
+  { heading: "Instructors", roles: ["Professor", "Instructor"] },
+  { heading: "Teaching Assistants", roles: ["Teaching Assistant"] },
+];
+const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+for (const group of groups) {
+  const people = group.roles.flatMap(r => items.filter(i => i.role === r));
+  if (people.length === 0) continue;
+%>
+<h2 id="<%= slug(group.heading) %>" class="anchored"><%= group.heading %></h2>
+<% for (const p of people) { %>
+<div class="staffer">
+<% if (p.photo) { %><img class="staffer-image" src="<%= p.photo %>" alt=""><% } %>
+<div>
+<h3 class="staffer-name anchored" id="<%= slug(p.name) %>"><% if (p.website) { %><a href="<%= p.website %>"><%= p.name %></a><% } else { %><%= p.name %><% } %></h3>
+<% if (p.pronouns) { %><p><span class="staffer-pronouns"><%= p.pronouns %></span></p><% } %>
+<% if (p.email) { %><p><a href="mailto:<%= p.email %>"><%= p.email %></a></p><% } %>
+<% if (p.meta) { %><dl class="staffer-meta"><% for (const [k, v] of Object.entries(p.meta)) { %><dt><%= k %></dt><dd><%= v %></dd><% } %></dl><% } %>
+<% if (p.description) { %><p><%= p.description %></p><% } %>
+</div>
+</div>
+<% } %>
+<% } %>
