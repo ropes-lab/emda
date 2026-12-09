@@ -18,6 +18,40 @@ iframe {
   max-width: 100%;
 }
 
+// Lab logo in the footer
+.lab-footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.5rem;
+
+  img {
+    height: 28px;
+    width: auto;
+    opacity: 0.6;
+    transition: opacity 0.2s;
+  }
+
+  a:hover img {
+    opacity: 1;
+  }
+
+  span {
+    font-size: 0.75rem;
+    color: $grey-dk-000;
+  }
+}
+
+// Course icons on the landing page
+.course-icons {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  margin: 1rem auto 2rem;
+}
+
 details {
   @extend .mb-4;
 }

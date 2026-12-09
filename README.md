@@ -7,6 +7,7 @@ permalink: /:path/
 
 # Energy Markets and Data Analytics
 
+<img class="course-icons" src="{{ '/assets/images/ropes_icons.svg' | relative_url }}" alt="Icons for energy systems, data, and markets and analytics">
 
 ## Course information
 
@@ -40,7 +41,7 @@ The course is organized around three modules that reflect the typical approach t
 
 - **Lectures** introduce the concepts and models of each module.
 - **Guided workshops** are interactive, hands-on sessions in which we implement the methods from the lectures together.
-- **Independent workshops** give time to work on the models and the course project, and include the module quiz.
+- **Independent workshops** give time to work on the models and the course project with access to the instructors, and include the module quiz.
 - **Course project:** A project developed throughout the semester using provided tasks, data, and supporting materials. Students work individually or in small groups, depending on enrollment. Project organization will be communicated at the beginning of the course.
 
 ### Prerequisites

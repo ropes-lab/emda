@@ -34,11 +34,11 @@ The final letter grade is based on the total score (TS) at the end of the semest
 
 ### Quizzes (20%)
 
-There will be **three quizzes**, one per module. The combined quiz score is the **total points earned across all three quizzes divided by the total points available**. The exact format of the quizzes is to be announced.
+There will bethree quizzes, one per module. The combined quiz score is the total points earned across all three quizzes divided by the total points available. The exact format of the quizzes is to be announced.
 
 ### Course project (60%)
 
-- **Intermediate deliverables (3 × 10%).** Each deliverable consists of code or computational notebooks demonstrating a working implementation of the model or method developed in that module. Submissions are usually due **one week after the final hands-on workshop of each module**.
+- **Intermediate deliverables (3 × 10%).** Each deliverable consists of code or computational notebooks demonstrating a working implementation of the model or method developed in that module. Submissions are usually due one week after the final hands-on workshop of each module.
 - **Final deliverable (30%).** Code or computational notebooks together with a written report and/or presentation that analyzes and interprets the results. The format, evaluation criteria, and submission instructions will be provided during the semester.
 
 ### Final exam (20%)
