@@ -13,7 +13,7 @@ This course is supported by the **[Rutgers Climate and Energy Institute](https:/
 - **Semester:** Spring 2027
 - **Meetings:** Mondays, 6–9 pm, COR 602
 - **Delivery format:** In-person, hybrid, or online (to be confirmed)
-- **Instructors:** Robert Mieth ([robert.mieth@rutgers.edu](mailto:robert.mieth@rutgers.edu)), Daniel Moore ([dm1317@scarletmail.rutgers.edu](mailto:dm1317@scarletmail.rutgers.edu))
+- **Instructors:** Robert Mieth ([robert.mieth@rutgers.edu](mailto:robert.mieth@rutgers.edu)), Daniel Moore ([daniel.l.moore@rutgers.edu](mailto:daniel.l.moore@rutgers.edu))
 - **Office hours:** To be announced
 - **Course platforms:** Canvas
 - **Prerequisites:** Basic knowledge of optimization and mathematical programming (see [below](#prerequisites))
