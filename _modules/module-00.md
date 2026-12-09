@@ -4,7 +4,7 @@ title: Introduction and Setup
 
 Jan 25
 : **Lecture**{: .label .label-blue }
-  **Workhop**{: .label .label-green}
+  **Workshop**{: .label .label-green }
 
-  - Course introduction
-  - Software overview and set-up guide
+  - Course overview and motivation
+  - Software introduction and installation guide
