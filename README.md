@@ -9,6 +9,10 @@ permalink: /:path/
 
 <img class="course-icons" src="{{ '/assets/images/ropes_icons.svg' | relative_url }}" alt="Icons for energy systems, data, and markets and analytics">
 
+
+This course is supported by the **[Rutgers Climate and Energy Institute](https://rcei.rutgers.edu)** and part of the [RCEI Clean Energy Graduate Certificate Program](https://rcei.rutgers.edu/about/programs/clean-energy-fellowship-certificate/clean-energy-certificate/).
+
+
 ## Course information
 
 - **Course:** 16:540:559:01/90/91 – Energy Markets and Data Analytics
