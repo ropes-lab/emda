@@ -9,6 +9,7 @@ website:
   title: "EMDA (16:540:559)"
   description: "EMDA Course Website"
   site-url: "https://ropes-lab.github.io/emda"
+  favicon: images/favicon.ico
   search:
     location: navbar
     type: textbox
