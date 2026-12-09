@@ -13,7 +13,7 @@ This course is supported by the **[Rutgers Climate and Energy Institute](https:/
 - **Semester:** Spring 2027
 - **Meetings:** Mondays, 6–9 pm, COR 602
 - **Delivery format:** In-person, hybrid, or online (to be confirmed)
-- **Instructors:** Robert Mieth ([robert.mieth@rutgers.edu](mailto:robert.mieth@rutgers.edu)), Daniel Moore ([dm1317@scarletmail.rutgers.edu](mailto:dm1317@scarletmail.rutgers.edu))
+- **Instructors:** Robert Mieth ([robert.mieth@rutgers.edu](mailto:robert.mieth@rutgers.edu)), Daniel Moore ([daniel.l.moore@rutgers.edu](mailto:daniel.l.moore@rutgers.edu))
 - **Office hours:** To be announced
 - **Course platforms:** Canvas
 - **Prerequisites:** Basic knowledge of optimization and mathematical programming (see [below](#prerequisites))
@@ -49,9 +49,10 @@ There are no formal prerequisites, but students are expected to have basic knowl
 
 ### Course materials and software
 
-Lecture and workshop materials, data, supporting materials, and assignments will be provided through this website and/or Canvas. The workshops use [Julia](https://julialang.org) and [JuMP](https://jump.dev) as the central programming tools. No prior knowledge of either is required. Other programming languages or optimization environments may be used after consultation with the instructors.
+Lecture and workshop materials, data, supporting materials, and assignments will be provided through this website and/or Canvas. Workshop pages and their Julia notebooks are on the [EMDA workshop site](https://dmoored4.github.io/emda-workshops/), linked from the [schedule](schedule.qmd). The workshops use [Julia](https://julialang.org) and [JuMP](https://jump.dev) as the central programming tools. No prior knowledge of either is required. Other programming languages or optimization environments may be used after consultation with the instructors.
 
 ## Quick links
 
 - [Schedule](schedule.qmd)
+- [Workshops](https://dmoored4.github.io/emda-workshops/)
 - [Course Staff](team.qmd)

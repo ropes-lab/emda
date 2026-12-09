@@ -9,6 +9,7 @@ website:
   title: "EMDA (16:540:559)"
   description: "EMDA Course Website"
   site-url: "https://ropes-lab.github.io/emda"
+  favicon: images/favicon.ico
   search:
     location: navbar
     type: textbox
@@ -34,6 +35,19 @@ website:
         href: schedule.qmd
       - text: Course Team
         href: team.qmd
+      # Workshop pages are on a separate site (github.com/dmoored4/emda-workshops), whose
+      # sidebar lists the same entries as this one. Daniel keeps this section in step with it.
+      - section: Workshops
+        href: https://dmoored4.github.io/emda-workshops/
+        contents:
+          - text: Setup and installation
+            href: https://dmoored4.github.io/emda-workshops/workshops/00-setup.html
+          - text: "Module I: Resource adequacy"
+            href: https://dmoored4.github.io/emda-workshops/workshops/01-resource-adequacy.html
+          - text: "Module II: Capacity planning"
+            href: https://dmoored4.github.io/emda-workshops/workshops/02-capacity-planning.html
+          - text: "Module III: Production cost"
+            href: https://dmoored4.github.io/emda-workshops/workshops/03-production-cost.html
 
   page-footer:
     left: |

@@ -29,6 +29,7 @@ Jan 25
 
     - Course overview and motivation
     - Software introduction and installation guide
+    - [Workshop materials: software introduction and installation guide](https://dmoored4.github.io/emda-workshops/workshops/00-setup.html)
 :::
 
 ## Module I: Resource Adequacy and Capacity Markets
@@ -43,7 +44,7 @@ Feb 8
 :   [Workshop]{.label .label-green}
 
     - Guided workshop: Monte Carlo reliability assessment
-    - [Julia notebook](#)
+    - [Workshop materials: Monte Carlo reliability assessment](https://dmoored4.github.io/emda-workshops/workshops/01-resource-adequacy.html)
 
 Feb 15
 :   [Workshop]{.label .label-green}
@@ -71,7 +72,7 @@ Mar 8
 :   [Workshop]{.label .label-green}
 
     - Guided workshop: expansion planning model and k-means clustering
-    - [Julia notebook](#)
+    - [Workshop materials: expansion planning model and k-means clustering](https://dmoored4.github.io/emda-workshops/workshops/02-capacity-planning.html)
 
 Mar 15
 :   [No class]{.label}
@@ -114,7 +115,7 @@ Apr 26
 :   [Workshop]{.label .label-green}
 
     - Guided workshop: SCUC/SCED production cost model and reserve requirements
-    - [Julia notebook](#)
+    - [Workshop materials: SCUC/SCED production cost model and reserve requirements](https://dmoored4.github.io/emda-workshops/workshops/03-production-cost.html)
 
 May 3
 :   [Workshop]{.label .label-green}
