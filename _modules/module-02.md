@@ -1,5 +1,5 @@
 ---
-title: "Module II: Capacity Planning and Investment Economics"
+title: "Module II: Capacity Planning and Energy Economics"
 ---
 
 Feb 22
