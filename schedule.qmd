@@ -89,7 +89,7 @@ Mar 22
 Mar 29
 :   [Guest Lecture]{.label .label-purple}
 
-    - TBC
+    - Aziz Ezzat (Rutgers): Electricity Price Forecasting [confirmed]
 :::
 
 ## Module III: Production Cost and Electricity Market Modeling
@@ -109,7 +109,7 @@ Apr 12
 Apr 19
 :   [Guest Lecture]{.label .label-purple}
 
-    - Constance Crozier (Georgia Tech): Data Center Flexibility
+    - Constance Crozier (Georgia Tech): Data Center Flexibility [confirmed]
 
 Apr 26
 :   [Workshop]{.label .label-green}
