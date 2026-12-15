@@ -19,7 +19,7 @@ website:
     background: light
     right:
       - text: ROPES Lab
-        href: https://sites.rutgers.edu/ropes-lab/
+        href: https://ropes-lab.github.io
       - text: ROPES Lab on GitHub
         href: https://github.com/ropes-lab
 
@@ -51,7 +51,7 @@ website:
 
   page-footer:
     left: |
-      [![](/images/ropes_logo.svg){.lab-logo fig-alt="ROPES Lab logo"}](https://sites.rutgers.edu/ropes-lab/)
+      [![](/images/ropes_logo.svg){.lab-logo fig-alt="ROPES Lab logo"}](https://ropes-lab.github.io)
       Energy Markets and Data Analytics · Rutgers University
 
 format:
